@@ -1,0 +1,4 @@
+function Home() {
+  return <h1>Student Management System</h1>;
+}
+export default Home;
